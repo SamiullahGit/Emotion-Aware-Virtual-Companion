@@ -1,0 +1,7 @@
+node_modules/
+train_venv/
+backend/__pycache__/
+*.pyc
+.env
+training/dataset/
+*.h5

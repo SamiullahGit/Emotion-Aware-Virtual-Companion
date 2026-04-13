@@ -1,0 +1,13 @@
+{
+  "name": "companion-ai",
+  "version": "1.0.0",
+  "description": "Emotion-Aware Virtual Companion — TOA Project",
+  "main": "electron/main.js",
+  "scripts": {
+    "start": "electron .",
+    "install-backend": "cd backend && pip install -r ../requirements.txt"
+  },
+  "devDependencies": {
+    "electron": "^33.0.0"
+  }
+}

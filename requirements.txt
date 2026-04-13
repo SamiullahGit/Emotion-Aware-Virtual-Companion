@@ -1,0 +1,15 @@
+# ============================================================
+# requirements.txt — Backend / App dependencies
+# Python 3.14+ compatible (NO TensorFlow here)
+# Install with: pip install -r requirements.txt
+# ============================================================
+
+fastapi==0.110.0
+uvicorn==0.29.0
+opencv-python==4.9.0.80
+numpy==1.26.4
+pillow==10.3.0
+requests>=2.31.0
+python-multipart==0.0.9
+python-dotenv==1.0.0
+aiofiles==23.2.1

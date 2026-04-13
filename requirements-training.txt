@@ -1,0 +1,20 @@
+# ============================================================
+# requirements-training.txt — Model training dependencies
+# Requires Python 3.11 (TensorFlow does NOT support 3.14)
+#
+# Setup:
+#   py -3.11 -m venv train_venv
+#   train_venv\Scripts\activate
+#   pip install -r requirements-training.txt
+#
+# Then run:
+#   cd training
+#   python train_model.py
+# ============================================================
+
+tensorflow==2.15.0
+numpy==1.26.4
+opencv-python==4.9.0.80
+pillow==10.3.0
+matplotlib==3.8.4
+scikit-learn==1.4.2
